@@ -1,0 +1,8 @@
+ticket_id,message,reason
+3,"Hello, hope you are having a nice day!",Greeting only
+6,hi,Greeting only
+7,CONGRATULATIONS! You have won a free iPhone. Click here http://bit.ly/win-now to claim your prize!,Spam
+8,Flash sale! 50% off all plans this weekend only. Use promo code SAVE50. Unsubscribe anytime.,Promotional broadcast
+9,,Empty message
+12,The payment page crashes every time I click 'Checkout' on Chrome. Please fix this ASAP!,Duplicate of ticket 1
+17,"Earn $5000 a week working from home! Limited time offer, act now.",Spam

@@ -1,0 +1,24 @@
+============================================================
+Test case 1
+Input    : The payment page crashes every time I click 'Checkout' on Chrome. Please fix this ASAP!
+Expected : category=Bug Report, priority=Urgent, sentiment=Negative
+Actual   : category=Bug Report, priority=Urgent, sentiment=Negative
+Product  : Payment Page
+Reply    : We apologize for the inconvenience you are experiencing on the payment page, and our team will look into this issue right away.
+Result   : PASS
+============================================================
+Test case 2
+Input    : Hi team, it would be awesome if you could add a dark mode to the mobile app.
+Expected : category=Feature Request, priority=Medium, sentiment=Positive
+Actual   : category=Feature Request, priority=Medium, sentiment=Positive
+Product  : Mobile app
+Reply    : Thank you for the suggestion to add dark mode to the mobile app; our team will certainly review this for a future update.
+Result   : PASS
+============================================================
+Test case 3
+Input    : Hello, hope you are having a nice day!
+Expected : Ignored / Non-Qualifying
+Actual   : Ignored (Greeting only)
+Result   : PASS
+============================================================
+OFFICIAL TESTS PASSED: 3 of 3
